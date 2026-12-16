@@ -38,15 +38,16 @@ Images are resized to fit within 224 × 224 pixels, preserving their original as
 
 ```text
 Image_Classification_Exactitudes/
-├── README.md
+├── analysis/
+│   └── CNN.ipynb
 ├── data/
 |   ├── exactitudes_images.zip
 |   └── exactitudes_with_images.csv
-├── data_notebooks/
+├── wrangling/
 │   ├── 01_Dataset_Creation.ipynb
 │   ├── 02_Downloading_Compressed_Images.ipynb
-└──project_notebooks/
-    └── CNN.ipynb
+└── README.md
+
 ```
 
 The repository contains data, metadata, documentation, and analysis. 
